@@ -74,7 +74,7 @@ export default function Practitioners() {
       <Container maxWidth="xl">
         {/* HERO */}
         <Stack spacing={3} sx={{ mb: 5 }}>
-          <Stack direction="row" alignItems="center" spacing={1}>
+          <Stack sx={{ direction: "row", alignItems: "center", }} spacing={1}>
             <Box
               sx={{
                 width: 38,
@@ -91,9 +91,11 @@ export default function Practitioners() {
 
             <Typography
               variant="overline"
-              fontWeight={800}
-              color="#16836F"
-              letterSpacing={2}
+            sx={{
+                fontWeight: 800,
+              color: "#16836F",
+              letterSpacing: 2,
+            }}
             >
               PARKI TREK · ANNUAIRE
             </Typography>
@@ -101,13 +103,13 @@ export default function Practitioners() {
 
           <Typography
             variant="h3"
-            fontWeight={900}
             sx={{
               maxWidth: 750,
               fontSize: { xs: '2.1rem', md: '3.5rem' },
               letterSpacing: '-1.5px',
               lineHeight: 1.15,
               color: '#18352D',
+              fontWeight: 900,
             }}
           >
             Les bons professionnels,
@@ -127,7 +129,7 @@ export default function Practitioners() {
           </Typography>
 
           {/* STATS */}
-          <Stack direction="row" spacing={2} flexWrap="wrap">
+          <Stack sx={{ direction: "row", flexWrap: "wrap", }} direction="row" spacing={2}>
             <Paper
               elevation={0}
               sx={{
@@ -137,9 +139,9 @@ export default function Practitioners() {
                 minWidth: 145,
               }}
             >
-              <Stack direction="row" spacing={1} alignItems="center">
+              <Stack spacing={1} sx={{ direction: "row", alignItems: "center", }}>
                 <MdPeople color="#16836F" size={22} />
-                <Typography fontSize={24} fontWeight={900}>
+                <Typography sx={{ fontSize: "24px", fontWeight: 900 }}>
                   {practitioners.length}
                 </Typography>
               </Stack>
@@ -157,10 +159,9 @@ export default function Practitioners() {
                 minWidth: 145,
               }}
             >
-              <Stack direction="row" spacing={1} alignItems="center">
+              <Stack spacing={1} sx={{ direction: "row", alignItems: "center", }}>
                 <MdLocationOn color="#16836F" size={22} />
-                <Typography fontSize={24} fontWeight={900}>
-                  {new Set(practitioners.map((p) => p.city)).size}
+<Typography sx={{ fontSize: "24px", fontWeight: 900 }}>                  {new Set(practitioners.map((p) => p.city)).size}
                 </Typography>
               </Stack>
               <Typography variant="caption" color="text.secondary">
@@ -182,19 +183,21 @@ export default function Practitioners() {
         >
           <Grid container spacing={2}>
             <Grid size={{ xs: 12, md: 8 }}>
-              <TextField
-                fullWidth
-                value={search}
-                onChange={(event) => setSearch(event.target.value)}
-                placeholder="Rechercher un nom, une spécialité ou une ville..."
-                InputProps={{
-                  startAdornment: (
-                    <InputAdornment position="start">
-                      <MdSearch size={22} color="#16836F" />
-                    </InputAdornment>
-                  ),
-                }}
-              />
+<TextField
+  fullWidth
+  value={search}
+  onChange={(event) => setSearch(event.target.value)}
+  placeholder="Rechercher un nom, une spécialité ou une ville..."
+  slotProps={{
+    input: {
+      startAdornment: (
+        <InputAdornment position="start">
+          <MdSearch size={22} color="#16836F" />
+        </InputAdornment>
+      ),
+    },
+  }}
+/>
             </Grid>
 
             <Grid size={{ xs: 12, md: 4 }}>
@@ -223,13 +226,10 @@ export default function Practitioners() {
 
         {/* RESULTS */}
         <Stack
-          direction="row"
-          justifyContent="space-between"
-          alignItems="center"
-          sx={{ mb: 3 }}
+          sx={{ direction: "row", alignItems: "center", justifyContent: "space-between", }}
         >
           <Box>
-            <Typography variant="h5" fontWeight={900} color="#18352D">
+            <Typography variant="h5" sx={{ fontWeight: 900 }} color="#18352D">
               Professionnels référencés
             </Typography>
 
@@ -259,7 +259,7 @@ export default function Practitioners() {
           >
             <MdSearch size={42} color="#AAB8B0" />
 
-            <Typography variant="h6" fontWeight={800} sx={{ mt: 2 }}>
+            <Typography variant="h6" sx={{ mt: 2, fontWeight: 800 }}>
               Aucun professionnel trouvé
             </Typography>
 

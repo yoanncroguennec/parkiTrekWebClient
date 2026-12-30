@@ -98,9 +98,7 @@ export default function ProductItem({
           </div>
 
           <ProductButton
-            component="a"
             href={item.url}
-            target="_blank"
             rel="noopener noreferrer"
             endIcon={<FiArrowUpRight />}
           >
