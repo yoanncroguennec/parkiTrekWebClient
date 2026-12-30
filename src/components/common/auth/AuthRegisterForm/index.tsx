@@ -75,13 +75,13 @@ export default function AuthRegisterForm({
   }
 
   return (
-    <Box
+    <Stack
+    spacing={3}
       component="form"
       onSubmit={handleSubmit(onSubmit)}
       noValidate
       sx={{ width: '100%', maxWidth: 500, mx: 'auto' }}
     >
-      <Stack spacing={3}>
         {success && <Alert severity="success">{successMessage}</Alert>}
 
         {errorMessage && <Alert severity="error">{errorMessage}</Alert>}
@@ -296,7 +296,6 @@ export default function AuthRegisterForm({
         >
           {isSubmitting ? 'Création du compte...' : 'Créer mon compte'}
         </Button>
-      </Stack>
-    </Box>
+    </Stack>
   );
 }

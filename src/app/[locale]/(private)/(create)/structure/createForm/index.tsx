@@ -1,14 +1,67 @@
-import { InputAdornment, TextField } from '@mui/material';
-import React from 'react';
-import { Controller } from 'react-hook-form';
+'use client';
+
+import { useState } from 'react';
+
+import { Alert, InputAdornment, Stack, TextField } from '@mui/material';
+import { Controller, useFormContext } from 'react-hook-form';
 import { BsBuildingFill } from 'react-icons/bs';
 import { IoTextOutline } from 'react-icons/io5';
 import { MdMailOutline } from 'react-icons/md';
 import { TiPhoneOutline, TiPinOutline } from 'react-icons/ti';
+import { ProfessionalRegisterFormData } from '@/src/schemas/create/professionalRegister-form';
 
 export default function ProfessionalRegisterForm() {
+    const [success, setSuccess] = useState<boolean>(false);
+    const [successMessage, setSuccessMessage] = useState<string>('');
+    const [errorMessage, setErrorMessage] = useState<string>('');
+
+      // Récupération des fonctions du formulaire parent
+      const {
+        control,
+        handleSubmit,
+        formState: { errors, isSubmitting },
+      } = useFormContext<ProfessionalRegisterFormData>();
+    
+      // Fonction appelée uniquement si le formulaire est valide
+      async function onSubmit(data: ProfessionalRegisterFormData) {
+        setSuccess(false);
+        setSuccessMessage('');
+        setErrorMessage('');
+    
+        try {
+          // const result = await professionalRegister(data);
+    
+          // if (!result.success) {
+          //   setErrorMessage(result.message);
+          //   return;
+          // }
+    
+          // setSuccess(true);
+          // setSuccessMessage(result.message);
+        } catch (error) {
+          console.error('Erreur inscription :', error);
+    
+          setErrorMessage("Une erreur est survenue lors de l'inscription.");
+        }
+      }
+    
+      function clearMessages() {
+        setErrorMessage('');
+        setSuccess(false);
+        setSuccessMessage('');
+      }
+
   return (
-    <div>
+    <Stack
+    spacing={3}
+      component="form"
+      onSubmit={handleSubmit(onSubmit)}
+      noValidate
+      sx={{ width: '100%', maxWidth: 500, mx: 'auto' }}
+    >
+        {success && <Alert severity="success">{successMessage}</Alert>}
+
+        {errorMessage && <Alert severity="error">{errorMessage}</Alert>}
       {/* company name */}
       <Controller
         name="companyName"
@@ -205,6 +258,6 @@ export default function ProfessionalRegisterForm() {
           />
         )}
       />
-    </div>
+    </Stack>
   );
 }
