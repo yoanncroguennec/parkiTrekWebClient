@@ -29,6 +29,6 @@
     ".next/types/**/*.ts",
     ".next/dev/types/**/*.ts",
     "**/*.mts"
-  ],
+, "app/components/sections/file-explorer/filesGridSection/components/folderCard/constants/FolderCard.constants.tsx"  ],
   "exclude": ["node_modules"]
 }

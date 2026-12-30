@@ -1,0 +1,479 @@
+{
+  "project": {
+    "id": "parki-trek",
+    "name": "Parki Trek",
+    "description": "Projet sportif, humain et solidaire autour de la maladie de Parkinson",
+    "status": "in_progress",
+    "createdAt": "2026-12-01",
+    "updatedAt": "2026-12-26"
+  },
+  "categories": [
+    {
+      "id": "cat-001",
+      "name": "Identité & Branding",
+      "description": "Construire l'identité visuelle de Parki Trek",
+      "icon": "FiMountain",
+      "color": "#739B72",
+      "order": 1,
+      "subcategories": [
+        {
+          "id": "sub-001",
+          "name": "Identité visuelle",
+          "tasks": [
+            {
+              "id": "task-001",
+              "title": "Créer le logo Parki Trek",
+              "description": "Concevoir un logo reconnaissable et moderne",
+              "status": "completed",
+              "priority": "high",
+              "dueDate": "2026-12-10",
+              "tags": ["design", "branding"],
+              "subtasks": [
+                {
+                  "id": "st-001",
+                  "title": "Rechercher des inspirations",
+                  "completed": true
+                },
+                {
+                  "id": "st-002",
+                  "title": "Créer plusieurs propositions",
+                  "completed": true
+                },
+                {
+                  "id": "st-003",
+                  "title": "Valider le logo définitif",
+                  "completed": true
+                }
+              ]
+            },
+            {
+              "id": "task-002",
+              "title": "Créer la charte graphique",
+              "description": "Définir les couleurs, typographies et composants",
+              "status": "in_progress",
+              "priority": "high",
+              "dueDate": "2027-01-15",
+              "tags": ["design"],
+              "subtasks": [
+                {
+                  "id": "st-004",
+                  "title": "Définir les couleurs principales",
+                  "completed": true
+                },
+                {
+                  "id": "st-005",
+                  "title": "Choisir les typographies",
+                  "completed": false
+                },
+                {
+                  "id": "st-006",
+                  "title": "Créer les règles graphiques",
+                  "completed": false
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "cat-002",
+      "name": "Site Web",
+      "description": "Développement et optimisation du site",
+      "icon": "FiGlobe",
+      "color": "#668CA8",
+      "order": 2,
+      "subcategories": [
+        {
+          "id": "sub-002",
+          "name": "Frontend",
+          "tasks": [
+            {
+              "id": "task-003",
+              "title": "Développer la page d'accueil",
+              "description": "Créer une expérience immersive et responsive",
+              "status": "completed",
+              "priority": "high",
+              "dueDate": "2026-12-15",
+              "tags": ["nextjs", "mui"],
+              "subtasks": [
+                {
+                  "id": "st-007",
+                  "title": "Créer la section Hero",
+                  "completed": true
+                },
+                {
+                  "id": "st-008",
+                  "title": "Créer les sections de présentation",
+                  "completed": true
+                },
+                {
+                  "id": "st-009",
+                  "title": "Optimiser la version mobile",
+                  "completed": true
+                }
+              ]
+            },
+            {
+              "id": "task-004",
+              "title": "Développer la galerie photos",
+              "description": "Présenter les treks et les événements",
+              "status": "in_progress",
+              "priority": "medium",
+              "dueDate": "2027-01-20",
+              "tags": ["frontend", "gallery"],
+              "subtasks": [
+                {
+                  "id": "st-010",
+                  "title": "Créer les composants de galerie",
+                  "completed": true
+                },
+                {
+                  "id": "st-011",
+                  "title": "Ajouter les filtres",
+                  "completed": false
+                },
+                {
+                  "id": "st-012",
+                  "title": "Ajouter la visionneuse",
+                  "completed": false
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "sub-003",
+          "name": "Backend & Base de données",
+          "tasks": [
+            {
+              "id": "task-005",
+              "title": "Configurer Supabase",
+              "description": "Préparer l'infrastructure backend",
+              "status": "todo",
+              "priority": "high",
+              "dueDate": "2027-01-25",
+              "tags": ["supabase", "backend"],
+              "subtasks": [
+                {
+                  "id": "st-013",
+                  "title": "Configurer le projet Supabase",
+                  "completed": false
+                },
+                {
+                  "id": "st-014",
+                  "title": "Créer les tables PostgreSQL",
+                  "completed": false
+                },
+                {
+                  "id": "st-015",
+                  "title": "Configurer les politiques RLS",
+                  "completed": false
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "cat-003",
+      "name": "Parkinson & Sensibilisation",
+      "description": "Informer, sensibiliser et accompagner",
+      "icon": "FiHeart",
+      "color": "#D18B70",
+      "order": 3,
+      "subcategories": [
+        {
+          "id": "sub-004",
+          "name": "Contenus pédagogiques",
+          "tasks": [
+            {
+              "id": "task-006",
+              "title": "Créer les fiches informatives Parkinson",
+              "description": "Présenter les symptômes, traitements et ressources",
+              "status": "in_progress",
+              "priority": "high",
+              "dueDate": "2027-02-01",
+              "tags": ["santé", "information"],
+              "subtasks": [
+                {
+                  "id": "st-016",
+                  "title": "Présenter la maladie",
+                  "completed": true
+                },
+                {
+                  "id": "st-017",
+                  "title": "Présenter les symptômes",
+                  "completed": false
+                },
+                {
+                  "id": "st-018",
+                  "title": "Ajouter des sources médicales fiables",
+                  "completed": false
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "cat-004",
+      "name": "Annuaire santé",
+      "description": "Référencer les professionnels et structures",
+      "icon": "FiActivity",
+      "color": "#6A9E9B",
+      "order": 4,
+      "subcategories": [
+        {
+          "id": "sub-005",
+          "name": "Professionnels de santé",
+          "tasks": [
+            {
+              "id": "task-007",
+              "title": "Référencer les neurologues",
+              "description": "Constituer une base de professionnels",
+              "status": "todo",
+              "priority": "high",
+              "dueDate": "2027-02-15",
+              "tags": ["annuaire", "neurologie"],
+              "subtasks": [
+                {
+                  "id": "st-019",
+                  "title": "Définir les champs de référencement",
+                  "completed": false
+                },
+                {
+                  "id": "st-020",
+                  "title": "Identifier les sources de données",
+                  "completed": false
+                },
+                {
+                  "id": "st-021",
+                  "title": "Préparer le formulaire professionnel",
+                  "completed": false
+                }
+              ]
+            },
+            {
+              "id": "task-008",
+              "title": "Référencer les kinésithérapeutes",
+              "description": "Identifier les spécialistes de la rééducation",
+              "status": "todo",
+              "priority": "medium",
+              "dueDate": "2027-02-20",
+              "tags": ["annuaire", "rééducation"],
+              "subtasks": []
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "cat-005",
+      "name": "Trek & Sport",
+      "description": "Préparer les parcours et événements sportifs",
+      "icon": "FiMountain",
+      "color": "#9B9A5E",
+      "order": 5,
+      "subcategories": [
+        {
+          "id": "sub-006",
+          "name": "Organisation des treks",
+          "tasks": [
+            {
+              "id": "task-009",
+              "title": "Identifier les parcours en Bretagne",
+              "description": "Sélectionner des itinéraires adaptés et accessibles",
+              "status": "in_progress",
+              "priority": "high",
+              "dueDate": "2027-03-01",
+              "tags": ["trek", "bretagne"],
+              "subtasks": [
+                {
+                  "id": "st-022",
+                  "title": "Identifier les circuits",
+                  "completed": true
+                },
+                {
+                  "id": "st-023",
+                  "title": "Étudier l'accessibilité",
+                  "completed": false
+                },
+                {
+                  "id": "st-024",
+                  "title": "Évaluer les difficultés",
+                  "completed": false
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "cat-006",
+      "name": "Audiovisuel",
+      "description": "Créer des contenus vidéo et photographiques",
+      "icon": "FiVideo",
+      "color": "#B07F9B",
+      "order": 6,
+      "subcategories": [
+        {
+          "id": "sub-007",
+          "name": "Production vidéo",
+          "tasks": [
+            {
+              "id": "task-010",
+              "title": "Préparer le matériel audiovisuel",
+              "description": "Constituer un équipement de tournage mobile",
+              "status": "todo",
+              "priority": "medium",
+              "dueDate": "2027-02-10",
+              "tags": ["vidéo", "matériel"],
+              "subtasks": [
+                {
+                  "id": "st-025",
+                  "title": "Comparer les caméras",
+                  "completed": false
+                },
+                {
+                  "id": "st-026",
+                  "title": "Comparer les stabilisateurs",
+                  "completed": false
+                },
+                {
+                  "id": "st-027",
+                  "title": "Établir le budget matériel",
+                  "completed": false
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "cat-007",
+      "name": "Partenariats",
+      "description": "Développer le réseau national Parki Trek",
+      "icon": "FiUsers",
+      "color": "#C19B58",
+      "order": 7,
+      "subcategories": [
+        {
+          "id": "sub-008",
+          "name": "Associations & Soignants",
+          "tasks": [
+            {
+              "id": "task-011",
+              "title": "Contacter les associations Parkinson",
+              "description": "Présenter le projet et les possibilités de collaboration",
+              "status": "in_progress",
+              "priority": "high",
+              "dueDate": "2027-01-30",
+              "tags": ["partenariat", "association"],
+              "subtasks": [
+                {
+                  "id": "st-028",
+                  "title": "Identifier les associations",
+                  "completed": true
+                },
+                {
+                  "id": "st-029",
+                  "title": "Préparer une présentation",
+                  "completed": true
+                },
+                {
+                  "id": "st-030",
+                  "title": "Organiser les prises de contact",
+                  "completed": false
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "cat-008",
+      "name": "Communication",
+      "description": "Développer la visibilité et la communauté",
+      "icon": "FiMegaphone",
+      "color": "#C77E70",
+      "order": 8,
+      "subcategories": [
+        {
+          "id": "sub-009",
+          "name": "Réseaux sociaux",
+          "tasks": [
+            {
+              "id": "task-012",
+              "title": "Créer le calendrier éditorial",
+              "description": "Planifier les publications et campagnes",
+              "status": "todo",
+              "priority": "medium",
+              "dueDate": "2027-01-20",
+              "tags": ["marketing", "social-media"],
+              "subtasks": [
+                {
+                  "id": "st-031",
+                  "title": "Définir les thèmes",
+                  "completed": false
+                },
+                {
+                  "id": "st-032",
+                  "title": "Planifier les publications",
+                  "completed": false
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "cat-009",
+      "name": "Gestion & Financement",
+      "description": "Structurer et financer le projet",
+      "icon": "FiDollarSign",
+      "color": "#73958A",
+      "order": 9,
+      "subcategories": [
+        {
+          "id": "sub-010",
+          "name": "Financement",
+          "tasks": [
+            {
+              "id": "task-013",
+              "title": "Identifier les dispositifs de financement",
+              "description": "Étudier les aides et subventions disponibles",
+              "status": "todo",
+              "priority": "high",
+              "dueDate": "2027-02-28",
+              "tags": ["financement", "subventions"],
+              "subtasks": [
+                {
+                  "id": "st-033",
+                  "title": "Lister les dispositifs",
+                  "completed": false
+                },
+                {
+                  "id": "st-034",
+                  "title": "Vérifier les critères d'éligibilité",
+                  "completed": false
+                },
+                {
+                  "id": "st-035",
+                  "title": "Préparer les dossiers",
+                  "completed": false
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

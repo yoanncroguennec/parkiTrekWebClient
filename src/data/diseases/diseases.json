@@ -1,0 +1,32 @@
+{
+  "diseases": [
+    {
+      "code": "PARKINSON",
+      "label": "Maladie de Parkinson"
+    },
+    {
+      "code": "ALZHEIMER",
+      "label": "Maladie d'Alzheimer"
+    },
+    {
+      "code": "MULTIPLE_SCLEROSIS",
+      "label": "Sclérose en plaques"
+    },
+    {
+      "code": "ALS",
+      "label": "Sclérose latérale amyotrophique"
+    },
+    {
+      "code": "HUNTINGTON",
+      "label": "Maladie de Huntington"
+    },
+    {
+      "code": "LEWY_BODY",
+      "label": "Démence à corps de Lewy"
+    },
+    {
+      "code": "FRONTOTEMPORAL_DEMENTIA",
+      "label": "Dégénérescence frontotemporale"
+    }
+  ]
+}

@@ -1,0 +1,8 @@
+model Department {
+  id   String @id @db.VarChar(3)
+  name String @unique
+
+  users User[]
+
+  @@map("departments")
+}

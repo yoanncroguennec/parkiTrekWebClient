@@ -1,0 +1,280 @@
+{
+  "events": [
+    {
+      "id": "evt_001",
+      "slug": "randonnee-solidaire-parkinson",
+      "title": "Randonnée solidaire Parkinson",
+      "description": "Une randonnée ouverte à tous pour sensibiliser à la maladie de Parkinson et soutenir les personnes concernées.",
+      "category": "SPORT",
+      "subcategory": "HIKING",
+      "disease": ["PARKINSON"],
+      "organizer": {
+        "name": "Parki Trek",
+        "type": "ASSOCIATION"
+      },
+      "location": {
+        "name": "Parc de la Briqueterie",
+        "city": "Langueux",
+        "postalCode": "22360",
+        "department": "Côtes-d'Armor",
+        "country": "France",
+        "latitude": 48.498,
+        "longitude": -2.719
+      },
+      "date": {
+        "start": "2027-03-20T09:00:00+01:00",
+        "end": "2027-03-20T16:00:00+01:00"
+      },
+      "registration": {
+        "required": true,
+        "price": 5,
+        "currency": "EUR",
+        "url": null
+      },
+      "capacity": 100,
+      "participants": 42,
+      "accessibility": {
+        "wheelchairAccessible": true,
+        "adaptedActivities": true,
+        "description": "Parcours adapté avec plusieurs distances et accompagnement possible."
+      },
+      "media": {
+        "cover": "/assets/imgs/events/randonnee-parkinson.jpg",
+        "gallery": []
+      },
+      "tags": ["randonnée", "solidarité", "parkinson", "sensibilisation"],
+      "status": "PUBLISHED",
+      "featured": true
+    },
+    {
+      "id": "evt_002",
+      "slug": "journee-mondiale-parkinson",
+      "title": "Journée mondiale de Parkinson",
+      "description": "Une journée consacrée à l'information, aux échanges et à la sensibilisation autour de la maladie de Parkinson.",
+      "category": "AWARENESS",
+      "subcategory": "PUBLIC_EVENT",
+      "disease": ["PARKINSON"],
+      "organizer": {
+        "name": "Collectif de sensibilisation",
+        "type": "ORGANIZATION"
+      },
+      "location": {
+        "name": "Centre des congrès",
+        "city": "Rennes",
+        "postalCode": "35000",
+        "department": "Ille-et-Vilaine",
+        "country": "France",
+        "latitude": 48.117,
+        "longitude": -1.678
+      },
+      "date": {
+        "start": "2027-04-11T09:00:00+02:00",
+        "end": "2027-04-11T18:00:00+02:00"
+      },
+      "registration": {
+        "required": false,
+        "price": 0,
+        "currency": "EUR",
+        "url": null
+      },
+      "capacity": null,
+      "participants": 0,
+      "accessibility": {
+        "wheelchairAccessible": true,
+        "adaptedActivities": true,
+        "description": "Conférences accessibles et espaces de rencontre."
+      },
+      "media": {
+        "cover": "/assets/imgs/events/journee-parkinson.jpg",
+        "gallery": []
+      },
+      "tags": ["parkinson", "prévention", "information", "conférence"],
+      "status": "PUBLISHED",
+      "featured": true
+    },
+    {
+      "id": "evt_003",
+      "slug": "atelier-boxe-adaptee",
+      "title": "Atelier de boxe adaptée",
+      "description": "Découverte de la boxe adaptée dans un environnement encadré, avec des exercices de coordination et de mobilité.",
+      "category": "SPORT",
+      "subcategory": "BOXING",
+      "disease": ["PARKINSON", "MULTIPLE_SCLEROSIS"],
+      "organizer": {
+        "name": "Club sportif local",
+        "type": "SPORTS_CLUB"
+      },
+      "location": {
+        "name": "Complexe sportif",
+        "city": "Saint-Brieuc",
+        "postalCode": "22000",
+        "department": "Côtes-d'Armor",
+        "country": "France",
+        "latitude": 48.514,
+        "longitude": -2.765
+      },
+      "date": {
+        "start": "2027-05-08T14:00:00+02:00",
+        "end": "2027-05-08T16:00:00+02:00"
+      },
+      "registration": {
+        "required": true,
+        "price": 8,
+        "currency": "EUR",
+        "url": null
+      },
+      "capacity": 20,
+      "participants": 12,
+      "accessibility": {
+        "wheelchairAccessible": true,
+        "adaptedActivities": true,
+        "description": "Exercices modulables selon les capacités des participants."
+      },
+      "media": {
+        "cover": "/assets/imgs/events/boxe-adaptee.jpg",
+        "gallery": []
+      },
+      "tags": ["boxe", "sport adapté", "coordination", "parkinson"],
+      "status": "PUBLISHED",
+      "featured": false
+    },
+    {
+      "id": "evt_004",
+      "slug": "conference-maladie-alzheimer",
+      "title": "Comprendre la maladie d'Alzheimer",
+      "description": "Conférence d'information sur la maladie d'Alzheimer, les troubles cognitifs et l'accompagnement des proches.",
+      "category": "CONFERENCE",
+      "subcategory": "MEDICAL",
+      "disease": ["ALZHEIMER"],
+      "organizer": {
+        "name": "Centre de santé",
+        "type": "HEALTHCARE"
+      },
+      "location": {
+        "name": "Maison des associations",
+        "city": "Brest",
+        "postalCode": "29200",
+        "department": "Finistère",
+        "country": "France",
+        "latitude": 48.39,
+        "longitude": -4.486
+      },
+      "date": {
+        "start": "2027-06-12T18:00:00+02:00",
+        "end": "2027-06-12T20:00:00+02:00"
+      },
+      "registration": {
+        "required": true,
+        "price": 0,
+        "currency": "EUR",
+        "url": null
+      },
+      "capacity": 80,
+      "participants": 25,
+      "accessibility": {
+        "wheelchairAccessible": true,
+        "adaptedActivities": true,
+        "description": "Conférence ouverte aux patients, aidants et professionnels."
+      },
+      "media": {
+        "cover": "/assets/imgs/events/alzheimer-conference.jpg",
+        "gallery": []
+      },
+      "tags": ["alzheimer", "mémoire", "aidants", "conférence"],
+      "status": "PUBLISHED",
+      "featured": false
+    },
+    {
+      "id": "evt_005",
+      "slug": "marche-solidaire-sclerose-en-plaques",
+      "title": "Marche solidaire contre la sclérose en plaques",
+      "description": "Un événement de marche et de sensibilisation pour faire connaître la sclérose en plaques.",
+      "category": "SOLIDARITY",
+      "subcategory": "WALKING",
+      "disease": ["MULTIPLE_SCLEROSIS"],
+      "organizer": {
+        "name": "Collectif solidaire",
+        "type": "ORGANIZATION"
+      },
+      "location": {
+        "name": "Parc du Thabor",
+        "city": "Rennes",
+        "postalCode": "35000",
+        "department": "Ille-et-Vilaine",
+        "country": "France",
+        "latitude": 48.114,
+        "longitude": -1.667
+      },
+      "date": {
+        "start": "2027-09-18T10:00:00+02:00",
+        "end": "2027-09-18T15:00:00+02:00"
+      },
+      "registration": {
+        "required": true,
+        "price": 3,
+        "currency": "EUR",
+        "url": null
+      },
+      "capacity": 150,
+      "participants": 64,
+      "accessibility": {
+        "wheelchairAccessible": true,
+        "adaptedActivities": true,
+        "description": "Parcours court accessible et parcours classique."
+      },
+      "media": {
+        "cover": "/assets/imgs/events/sclerose-marche.jpg",
+        "gallery": []
+      },
+      "tags": ["sclérose en plaques", "marche", "solidarité"],
+      "status": "PUBLISHED",
+      "featured": false
+    },
+    {
+      "id": "evt_006",
+      "slug": "atelier-yoga-neurodegeneratif",
+      "title": "Yoga et relaxation adaptés",
+      "description": "Atelier de relaxation, respiration et mouvements doux destiné à favoriser le bien-être.",
+      "category": "WELLNESS",
+      "subcategory": "YOGA",
+      "disease": ["PARKINSON", "ALZHEIMER", "MULTIPLE_SCLEROSIS"],
+      "organizer": {
+        "name": "Association bien-être",
+        "type": "ASSOCIATION"
+      },
+      "location": {
+        "name": "Espace bien-être",
+        "city": "Morlaix",
+        "postalCode": "29600",
+        "department": "Finistère",
+        "country": "France",
+        "latitude": 48.577,
+        "longitude": -3.827
+      },
+      "date": {
+        "start": "2027-10-02T10:00:00+02:00",
+        "end": "2027-10-02T11:30:00+02:00"
+      },
+      "registration": {
+        "required": true,
+        "price": 5,
+        "currency": "EUR",
+        "url": null
+      },
+      "capacity": 15,
+      "participants": 8,
+      "accessibility": {
+        "wheelchairAccessible": true,
+        "adaptedActivities": true,
+        "description": "Mouvements doux avec adaptations individuelles."
+      },
+      "media": {
+        "cover": "/assets/imgs/events/yoga-adapte.jpg",
+        "gallery": []
+      },
+      "tags": ["yoga", "relaxation", "bien-être", "activité adaptée"],
+      "status": "PUBLISHED",
+      "featured": false
+    }
+  ]
+}

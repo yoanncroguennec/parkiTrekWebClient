@@ -1,0 +1,389 @@
+{
+  "metadata": {
+    "title": "Annuaire de professionnels de santé – accompagnement de la maladie de Parkinson",
+    "description": "Données de démonstration entièrement fictives. Les professionnels, coordonnées, adresses, horaires et sites internet ne correspondent pas à des structures réelles.",
+    "isDemo": true,
+    "language": "fr-FR",
+    "lastUpdated": "2026-12-24"
+  },
+  "practitioners": [
+    {
+      "id": "practitioner-001",
+      "firstName": "Camille",
+      "lastName": "Martin",
+      "profession": "Neurologue",
+      "specialty": "Maladie de Parkinson et troubles du mouvement",
+      "phone": "+33 0 00 00 00 01",
+      "email": "camille.martin@example.com",
+      "address": "12 rue des Tilleuls",
+      "postalCode": "22000",
+      "city": "Saint-Brieuc",
+      "country": "France",
+      "longitude": -2.7608,
+      "latitude": 48.5142,
+      "description": "Fiche de démonstration d'un neurologue spécialisé dans le diagnostic, le suivi et l'ajustement thérapeutique des personnes atteintes de la maladie de Parkinson.",
+      "website": "https://example.com/neurologie-saint-brieuc",
+      "openingHours": [
+        {
+          "day": "Lundi",
+          "isOpen": true,
+          "open": "09:00",
+          "close": "17:30"
+        },
+        {
+          "day": "Mardi",
+          "isOpen": true,
+          "open": "09:00",
+          "close": "17:30"
+        },
+        {
+          "day": "Mercredi",
+          "isOpen": true,
+          "open": "09:00",
+          "close": "12:30"
+        },
+        {
+          "day": "Jeudi",
+          "isOpen": true,
+          "open": "09:00",
+          "close": "17:30"
+        },
+        {
+          "day": "Vendredi",
+          "isOpen": true,
+          "open": "09:00",
+          "close": "16:00"
+        },
+        {
+          "day": "Samedi",
+          "isOpen": false,
+          "open": null,
+          "close": null
+        },
+        {
+          "day": "Dimanche",
+          "isOpen": false,
+          "open": null,
+          "close": null
+        }
+      ],
+      "appointmentRequired": true,
+      "isDemo": true
+    },
+    {
+      "id": "practitioner-002",
+      "firstName": "Alexandre",
+      "lastName": "Bernard",
+      "profession": "Kinésithérapeute",
+      "specialty": "Rééducation motrice et équilibre",
+      "phone": "+33 0 00 00 00 02",
+      "email": "alexandre.bernard@example.com",
+      "address": "8 avenue des Sports",
+      "postalCode": "22360",
+      "city": "Langueux",
+      "country": "France",
+      "longitude": -2.718,
+      "latitude": 48.495,
+      "description": "Fiche fictive présentant un kinésithérapeute proposant des séances axées sur la mobilité, la marche, l'équilibre, la posture et la prévention des chutes.",
+      "website": "https://example.com/kinesitherapie-langueux",
+      "openingHours": [
+        {
+          "day": "Lundi",
+          "isOpen": true,
+          "open": "08:30",
+          "close": "18:30"
+        },
+        {
+          "day": "Mardi",
+          "isOpen": true,
+          "open": "08:30",
+          "close": "18:30"
+        },
+        {
+          "day": "Mercredi",
+          "isOpen": true,
+          "open": "08:30",
+          "close": "12:30"
+        },
+        {
+          "day": "Jeudi",
+          "isOpen": true,
+          "open": "08:30",
+          "close": "18:30"
+        },
+        {
+          "day": "Vendredi",
+          "isOpen": true,
+          "open": "08:30",
+          "close": "17:00"
+        },
+        {
+          "day": "Samedi",
+          "isOpen": false,
+          "open": null,
+          "close": null
+        },
+        {
+          "day": "Dimanche",
+          "isOpen": false,
+          "open": null,
+          "close": null
+        }
+      ],
+      "appointmentRequired": true,
+      "isDemo": true
+    },
+    {
+      "id": "practitioner-003",
+      "firstName": "Élodie",
+      "lastName": "Petit",
+      "profession": "Orthophoniste",
+      "specialty": "Troubles de la voix, de la parole et de la déglutition",
+      "phone": "+33 0 00 00 00 03",
+      "email": "elodie.petit@example.com",
+      "address": "25 boulevard de la Gare",
+      "postalCode": "22190",
+      "city": "Plérin",
+      "country": "France",
+      "longitude": -2.779,
+      "latitude": 48.535,
+      "description": "Fiche fictive d'une orthophoniste accompagnant les difficultés de communication, la baisse d'intensité vocale et certains troubles de la déglutition pouvant être associés à Parkinson.",
+      "website": "https://example.com/orthophonie-plerin",
+      "openingHours": [
+        {
+          "day": "Lundi",
+          "isOpen": true,
+          "open": "09:00",
+          "close": "18:00"
+        },
+        {
+          "day": "Mardi",
+          "isOpen": true,
+          "open": "09:00",
+          "close": "18:00"
+        },
+        {
+          "day": "Mercredi",
+          "isOpen": false,
+          "open": null,
+          "close": null
+        },
+        {
+          "day": "Jeudi",
+          "isOpen": true,
+          "open": "09:00",
+          "close": "18:00"
+        },
+        {
+          "day": "Vendredi",
+          "isOpen": true,
+          "open": "09:00",
+          "close": "16:30"
+        },
+        {
+          "day": "Samedi",
+          "isOpen": false,
+          "open": null,
+          "close": null
+        },
+        {
+          "day": "Dimanche",
+          "isOpen": false,
+          "open": null,
+          "close": null
+        }
+      ],
+      "appointmentRequired": true,
+      "isDemo": true
+    },
+    {
+      "id": "practitioner-004",
+      "firstName": "Nadia",
+      "lastName": "Leroy",
+      "profession": "Ergothérapeute",
+      "specialty": "Autonomie et adaptation du domicile",
+      "phone": "+33 0 00 00 00 04",
+      "email": "nadia.leroy@example.com",
+      "address": "4 place des Marronniers",
+      "postalCode": "22950",
+      "city": "Trégueux",
+      "country": "France",
+      "longitude": -2.735,
+      "latitude": 48.49,
+      "description": "Fiche fictive d'une ergothérapeute qui évalue les activités quotidiennes et conseille des aides techniques ou des aménagements pour favoriser l'autonomie.",
+      "website": "https://example.com/ergotherapie-tregueux",
+      "openingHours": [
+        {
+          "day": "Lundi",
+          "isOpen": true,
+          "open": "08:30",
+          "close": "17:00"
+        },
+        {
+          "day": "Mardi",
+          "isOpen": true,
+          "open": "08:30",
+          "close": "17:00"
+        },
+        {
+          "day": "Mercredi",
+          "isOpen": true,
+          "open": "08:30",
+          "close": "12:00"
+        },
+        {
+          "day": "Jeudi",
+          "isOpen": true,
+          "open": "08:30",
+          "close": "17:00"
+        },
+        {
+          "day": "Vendredi",
+          "isOpen": true,
+          "open": "08:30",
+          "close": "16:00"
+        },
+        {
+          "day": "Samedi",
+          "isOpen": false,
+          "open": null,
+          "close": null
+        },
+        {
+          "day": "Dimanche",
+          "isOpen": false,
+          "open": null,
+          "close": null
+        }
+      ],
+      "appointmentRequired": true,
+      "isDemo": true
+    },
+    {
+      "id": "practitioner-005",
+      "firstName": "Thomas",
+      "lastName": "Moreau",
+      "profession": "Psychologue",
+      "specialty": "Accompagnement psychologique des maladies chroniques",
+      "phone": "+33 0 00 00 00 05",
+      "email": "thomas.moreau@example.com",
+      "address": "17 rue des Écoles",
+      "postalCode": "22440",
+      "city": "Ploufragan",
+      "country": "France",
+      "longitude": -2.794,
+      "latitude": 48.491,
+      "description": "Fiche fictive d'un psychologue proposant un espace d'écoute et un accompagnement face aux répercussions émotionnelles, sociales et familiales d'une maladie chronique.",
+      "website": "https://example.com/psychologie-ploufragan",
+      "openingHours": [
+        {
+          "day": "Lundi",
+          "isOpen": false,
+          "open": null,
+          "close": null
+        },
+        {
+          "day": "Mardi",
+          "isOpen": true,
+          "open": "10:00",
+          "close": "19:00"
+        },
+        {
+          "day": "Mercredi",
+          "isOpen": true,
+          "open": "10:00",
+          "close": "19:00"
+        },
+        {
+          "day": "Jeudi",
+          "isOpen": true,
+          "open": "10:00",
+          "close": "19:00"
+        },
+        {
+          "day": "Vendredi",
+          "isOpen": true,
+          "open": "10:00",
+          "close": "17:00"
+        },
+        {
+          "day": "Samedi",
+          "isOpen": true,
+          "open": "09:00",
+          "close": "12:00"
+        },
+        {
+          "day": "Dimanche",
+          "isOpen": false,
+          "open": null,
+          "close": null
+        }
+      ],
+      "appointmentRequired": true,
+      "isDemo": true
+    },
+    {
+      "id": "practitioner-006",
+      "firstName": "Sophie",
+      "lastName": "Roux",
+      "profession": "Diététicienne-nutritionniste",
+      "specialty": "Nutrition et adaptation alimentaire",
+      "phone": "+33 0 00 00 00 06",
+      "email": "sophie.roux@example.com",
+      "address": "6 rue du Centre",
+      "postalCode": "22120",
+      "city": "Hillion",
+      "country": "France",
+      "longitude": -2.668,
+      "latitude": 48.514,
+      "description": "Fiche fictive d'une diététicienne proposant un accompagnement nutritionnel individualisé, notamment pour adapter les repas aux difficultés alimentaires et aux besoins de la personne.",
+      "website": "https://example.com/nutrition-hillion",
+      "openingHours": [
+        {
+          "day": "Lundi",
+          "isOpen": true,
+          "open": "09:00",
+          "close": "17:00"
+        },
+        {
+          "day": "Mardi",
+          "isOpen": true,
+          "open": "09:00",
+          "close": "17:00"
+        },
+        {
+          "day": "Mercredi",
+          "isOpen": false,
+          "open": null,
+          "close": null
+        },
+        {
+          "day": "Jeudi",
+          "isOpen": true,
+          "open": "09:00",
+          "close": "18:00"
+        },
+        {
+          "day": "Vendredi",
+          "isOpen": true,
+          "open": "09:00",
+          "close": "16:00"
+        },
+        {
+          "day": "Samedi",
+          "isOpen": false,
+          "open": null,
+          "close": null
+        },
+        {
+          "day": "Dimanche",
+          "isOpen": false,
+          "open": null,
+          "close": null
+        }
+      ],
+      "appointmentRequired": true,
+      "isDemo": true
+    }
+  ]
+}

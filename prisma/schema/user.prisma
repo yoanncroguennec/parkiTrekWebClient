@@ -1,0 +1,42 @@
+model User {
+  // Identifiant identique à celui de Supabase Auth
+  id    String @id @db.Uuid
+  email String @unique
+
+  // Informations personnelles
+  firstName  String
+  lastName   String
+  birthDate  DateTime? @db.Date
+  phone      String?
+  avatarUrl  String?
+  bio        String?
+  city       String?
+  postalCode String?
+
+  // Relation avec le département
+  nameDepartmentId String
+  department       Department @relation(fields: [nameDepartmentId], references: [id])
+
+  // Gestion des droits
+  role     Role    @default(USER)
+  isActive Boolean @default(true)
+
+  // Informations de connexion
+  lastLoginAt       DateTime?
+  preferredLanguage String    @default("fr")
+
+  // Dates de gestion
+  createdAt DateTime  @default(now())
+  updatedAt DateTime  @updatedAt
+  deletedAt DateTime?
+
+  // Relations avec les praticiens
+  createdPractitioners MedicalPractitioner[] @relation("PractitionerCreatedBy")
+  updatedPractitioners MedicalPractitioner[] @relation("PractitionerUpdatedBy")
+
+  // Index
+  @@index([role])
+  @@index([isActive])
+  @@index([createdAt])
+  @@index([nameDepartmentId])
+}

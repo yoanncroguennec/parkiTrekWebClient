@@ -1,0 +1,177 @@
+/* =========================================================
+   GLOBAL RESET
+========================================================= */
+
+* {
+  box-sizing: border-box;
+}
+
+html,
+body {
+  margin: 0;
+  padding: 0;
+}
+
+/* =========================================================
+   FIXED GLOBAL STAGE
+========================================================= */
+
+.depth-stage {
+  position: fixed;
+  inset: 0;
+
+  width: 100%;
+  height: 100vh;
+
+  overflow: hidden;
+
+  perspective: 1800px;
+  perspective-origin: 50% 50%;
+
+  background: #18251f;
+
+  z-index: 10;
+}
+
+/* =========================================================
+   CAMERA
+========================================================= */
+
+.depth-camera {
+  position: absolute;
+  inset: 0;
+  transform-style: preserve-3d;
+}
+
+.depth-world {
+  position: absolute;
+  inset: 0;
+  transform-style: preserve-3d;
+}
+
+.depth-panel {
+  position: absolute;
+  inset: 0;
+
+  width: 100%;
+  height: 100vh;
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  transform-style: preserve-3d;
+  backface-visibility: hidden;
+}
+
+/* =========================================================
+   CONTENT
+========================================================= */
+
+.depth-content {
+  width: min(1100px, 90%);
+
+  text-align: center;
+
+  color: #f4f2ec;
+
+  will-change: transform, opacity, filter;
+}
+
+/* =========================================================
+   NUMBER
+========================================================= */
+
+.depth-number {
+  display: block;
+
+  margin-bottom: 30px;
+
+  font-size: 14px;
+  letter-spacing: 5px;
+
+  opacity: 0.6;
+}
+
+/* =========================================================
+   TITLE
+========================================================= */
+
+.depth-content h1 {
+  margin: 0;
+
+  font-size: clamp(45px, 10vw, 130px);
+  font-weight: 800;
+
+  letter-spacing: -5px;
+  line-height: 0.95;
+}
+
+/* =========================================================
+   SUBTITLE
+========================================================= */
+
+.depth-content p {
+  margin-top: 30px;
+
+  font-size: 18px;
+  letter-spacing: 2px;
+
+  opacity: 0.7;
+}
+
+/* =========================================================
+   SCROLL INDICATOR
+========================================================= */
+
+.depth-progress {
+  position: absolute;
+
+  left: 50%;
+  bottom: 35px;
+
+  transform: translateX(-50%);
+
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 12px;
+
+  color: #f4f2ec;
+
+  font-size: 10px;
+  letter-spacing: 4px;
+
+  z-index: 20;
+}
+
+.depth-progress-line {
+  width: 1px;
+  height: 35px;
+
+  background: rgba(244, 242, 236, 0.6);
+}
+
+/* =========================================================
+   SCROLL TRACK
+========================================================= */
+
+.depth-scroll-track {
+  position: relative;
+  width: 100%;
+  pointer-events: none;
+}
+
+/* =========================================================
+   RESPONSIVE
+========================================================= */
+
+@media (max-width: 768px) {
+  .depth-content h1 {
+    letter-spacing: -2px;
+  }
+
+  .depth-content p {
+    font-size: 14px;
+  }
+}
