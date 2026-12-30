@@ -1,68 +1,75 @@
+
 'use client';
 
 import { useState } from 'react';
 
 import { Alert, InputAdornment, Stack, TextField } from '@mui/material';
 import { Controller, useFormContext } from 'react-hook-form';
+
 import { BsBuildingFill } from 'react-icons/bs';
 import { IoTextOutline } from 'react-icons/io5';
 import { MdMailOutline } from 'react-icons/md';
 import { TiPhoneOutline, TiPinOutline } from 'react-icons/ti';
-import { ProfessionalRegisterFormData } from '@/src/schemas/create/professionalRegister-form';
+
+import type { ProfessionalRegisterFormData } from '@/src/schemas/create/professionalRegister-form';
 
 export default function ProfessionalRegisterForm() {
-    const [success, setSuccess] = useState<boolean>(false);
-    const [successMessage, setSuccessMessage] = useState<string>('');
-    const [errorMessage, setErrorMessage] = useState<string>('');
+  const [success, setSuccess] = useState(false);
+  const [successMessage, setSuccessMessage] = useState('');
+  const [errorMessage, setErrorMessage] = useState('');
 
-      // Récupération des fonctions du formulaire parent
-      const {
-        control,
-        handleSubmit,
-        formState: { errors, isSubmitting },
-      } = useFormContext<ProfessionalRegisterFormData>();
-    
-      // Fonction appelée uniquement si le formulaire est valide
-      async function onSubmit(data: ProfessionalRegisterFormData) {
-        setSuccess(false);
-        setSuccessMessage('');
-        setErrorMessage('');
-    
-        try {
-          // const result = await professionalRegister(data);
-    
-          // if (!result.success) {
-          //   setErrorMessage(result.message);
-          //   return;
-          // }
-    
-          // setSuccess(true);
-          // setSuccessMessage(result.message);
-        } catch (error) {
-          console.error('Erreur inscription :', error);
-    
-          setErrorMessage("Une erreur est survenue lors de l'inscription.");
-        }
-      }
-    
-      function clearMessages() {
-        setErrorMessage('');
-        setSuccess(false);
-        setSuccessMessage('');
-      }
+  const {
+    control,
+    handleSubmit,
+    formState: { errors, isSubmitting },
+  } = useFormContext<ProfessionalRegisterFormData>();
+
+  async function onSubmit(data: ProfessionalRegisterFormData) {
+    setSuccess(false);
+    setSuccessMessage('');
+    setErrorMessage('');
+
+    try {
+      // const result = await professionalRegister(data);
+
+      // if (!result.success) {
+      //   setErrorMessage(result.message);
+      //   return;
+      // }
+
+      // setSuccess(true);
+      // setSuccessMessage(result.message);
+
+    } catch (error) {
+      console.error('Erreur inscription :', error);
+
+      setErrorMessage(
+        "Une erreur est survenue lors de l'inscription."
+      );
+    }
+  }
 
   return (
     <Stack
-    spacing={3}
+      spacing={3}
       component="form"
       onSubmit={handleSubmit(onSubmit)}
       noValidate
       sx={{ width: '100%', maxWidth: 500, mx: 'auto' }}
     >
-        {success && <Alert severity="success">{successMessage}</Alert>}
+      {success && (
+        <Alert severity="success">
+          {successMessage}
+        </Alert>
+      )}
 
-        {errorMessage && <Alert severity="error">{errorMessage}</Alert>}
-      {/* company name */}
+      {errorMessage && (
+        <Alert severity="error">
+          {errorMessage}
+        </Alert>
+      )}
+
+      {/* Nom de l'entreprise */}
       <Controller
         name="companyName"
         control={control}
@@ -86,6 +93,7 @@ export default function ProfessionalRegisterForm() {
           />
         )}
       />
+
       {/* Email */}
       <Controller
         name="email"
@@ -113,16 +121,18 @@ export default function ProfessionalRegisterForm() {
         )}
       />
 
+      {/* Téléphone */}
       <Controller
         name="phone"
         control={control}
         render={({ field }) => (
           <TextField
             {...field}
+            type="tel"
             label="Numéro de téléphone"
             fullWidth
             error={!!errors.phone}
-            helperText={errors.pone?.message}
+            helperText={errors.phone?.message}
             placeholder="07*********"
             slotProps={{
               input: {
@@ -137,39 +147,33 @@ export default function ProfessionalRegisterForm() {
         )}
       />
 
+      {/* Site internet */}
       <Controller
         name="website"
         control={control}
         render={({ field }) => (
           <TextField
             {...field}
+            type="url"
             label="Site internet"
             fullWidth
             error={!!errors.website}
             helperText={errors.website?.message}
             placeholder="https://www.votre-site-internet.com"
-            slotProps={{
-              input: {
-                startAdornment: (
-                  <InputAdornment position="start">
-                    <TiPhoneOutline />
-                  </InputAdornment>
-                ),
-              },
-            }}
           />
         )}
       />
 
+      {/* Adresse */}
       <Controller
         name="adress"
         control={control}
         render={({ field }) => (
           <TextField
             {...field}
-            label="Adresse Postale"
+            label="Adresse postale"
             fullWidth
-            error={!!errors.adresse}
+            error={!!errors.adress}
             helperText={errors.adress?.message}
             placeholder="40 rue Rivoli"
             slotProps={{
@@ -184,13 +188,15 @@ export default function ProfessionalRegisterForm() {
           />
         )}
       />
+
+      {/* Ville */}
       <Controller
         name="city"
         control={control}
         render={({ field }) => (
           <TextField
             {...field}
-            label="Paris"
+            label="Ville"
             fullWidth
             error={!!errors.city}
             helperText={errors.city?.message}
@@ -208,6 +214,7 @@ export default function ProfessionalRegisterForm() {
         )}
       />
 
+      {/* Code postal */}
       <Controller
         name="postCode"
         control={control}
@@ -232,21 +239,24 @@ export default function ProfessionalRegisterForm() {
         )}
       />
 
+      {/* Présentation */}
       <Controller
         name="bio"
         control={control}
         render={({ field }) => (
           <TextField
             {...field}
-            label="Numéro de téléphone"
+            label="Présentation de votre entreprise"
             fullWidth
             error={!!errors.bio}
             helperText={errors.bio?.message}
             multiline
             minRows={3}
             maxRows={6}
-            inputProps={{ maxLength: 500 }}
             slotProps={{
+              htmlInput: {
+                maxLength: 500,
+              },
               input: {
                 startAdornment: (
                   <InputAdornment position="start">
