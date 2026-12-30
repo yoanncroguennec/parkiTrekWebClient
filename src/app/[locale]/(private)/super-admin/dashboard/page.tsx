@@ -37,7 +37,7 @@ export default async function SuperAdminDashboard({ params }: DashboardProps) {
 
   return (
     <Box sx={{ p: 3 }}>
-      <Typography variant="h4" fontWeight={700} mb={3}>
+      <Typography variant="h4" sx={{ fontWeight: 700 }}>
         Super Administration
       </Typography>
 
@@ -47,7 +47,7 @@ export default async function SuperAdminDashboard({ params }: DashboardProps) {
             <Paper sx={{ p: 3 }}>
               <Typography color="text.secondary">{stat.label}</Typography>
 
-              <Typography variant="h4" fontWeight={700}>
+      <Typography variant="h4" sx={{ fontWeight: 700 }}>
                 {stat.value}
               </Typography>
             </Paper>

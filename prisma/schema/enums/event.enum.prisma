@@ -1,0 +1,17 @@
+enum EventType {
+  MEETING
+  AWARENESS
+  SPORT
+  WORKSHOP
+  CONFERENCE
+  TRAINING
+  SOCIAL
+  OTHER
+}
+
+enum EventStatus {
+  DRAFT
+  PUBLISHED
+  CANCELLED
+  COMPLETED
+}

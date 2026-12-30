@@ -244,7 +244,7 @@ export default function ParkiTrekTodo() {
         fontFamily: 'inherit',
       }}
     >
-      <Box maxWidth={1320} mx="auto">
+      <Box sx={{ margin: "0 auto", }}>
         <TodoDashboard
           categories={categories}
           total={total}
