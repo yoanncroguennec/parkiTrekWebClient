@@ -6,7 +6,7 @@ import {
   BrushWrap,
 } from './Message.Styles';
 
-export default function HeaderMessage() {
+export default function HeaderMessageRight() {
   return (
     <MessageWrapper>
       <BrushTitle />

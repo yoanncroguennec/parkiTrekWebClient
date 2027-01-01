@@ -4,7 +4,7 @@ import { ScrollTrigger } from 'gsap/ScrollTrigger';
 import {
   HeaderActions,
   HeaderDescriptions,
-  HeaderMessage,
+  HeaderMessageRight,
   Logo,
 } from './components';
 // STYLES
@@ -18,10 +18,6 @@ export default function HeaderSection() {
       <Content>
         <Logo />
 
-        {/* =================================================
-            TAGLINE
-        ================================================= */}
-
         <Tagline gutterBottom>
           Marcher
           <br />
@@ -33,11 +29,7 @@ export default function HeaderSection() {
         <HeaderActions />
       </Content>
 
-      {/* ===================================================
-          MESSAGE DROITE
-      =================================================== */}
-
-      <HeaderMessage />
+      <HeaderMessageRight />
     </Header>
   );
 }
