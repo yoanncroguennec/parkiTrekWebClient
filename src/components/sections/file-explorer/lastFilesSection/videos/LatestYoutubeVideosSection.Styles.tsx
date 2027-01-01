@@ -6,6 +6,7 @@ import {
   Typography,
   styled,
 } from '@mui/material';
+import type { ButtonProps, IconButtonProps } from '@mui/material';
 
 export const YoutubeSection = styled(Box)(({ theme }) => ({
   position: 'relative',
@@ -129,7 +130,7 @@ export const YoutubeDescription = styled(Typography)({
   lineHeight: 1.7,
 });
 
-export const YoutubeChannelButton = styled(Button)(({ theme }) => ({
+export const YoutubeChannelButton = styled(Button)<ButtonProps>(({ theme }) => ({
   alignSelf: 'flex-start',
   minHeight: '43px',
   padding: '0 19px',
@@ -245,7 +246,7 @@ export const VideoThumbnail = styled(Box)({
   },
 });
 
-export const PlayButton = styled(IconButton)({
+export const PlayButton = styled(IconButton)<IconButtonProps>({
   position: 'absolute',
   zIndex: 2,
   top: '50%',

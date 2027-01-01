@@ -1,6 +1,8 @@
+
 import { createClient } from '@/src/libs/supabase/server';
 import { prisma } from '@/src/libs/prisma/prisma';
 import { redirect } from '@/i18n/navigation';
+
 import EditProfile from './EditProfile';
 
 interface PageProps {
@@ -8,7 +10,7 @@ interface PageProps {
 }
 
 export default async function EditProfilePage({ params }: PageProps) {
-  // 1. Récupérer la langue de la route
+  // 1. Récupérer la langue
   const { locale } = await params;
 
   // 2. Vérifier l'authentification
@@ -24,7 +26,7 @@ export default async function EditProfilePage({ params }: PageProps) {
     return null;
   }
 
-  // 3. Récupérer le profil depuis Prisma
+  // 3. Récupérer le profil
   const profile = await prisma.user.findUnique({
     where: { id: user.id },
   });
@@ -33,7 +35,7 @@ export default async function EditProfilePage({ params }: PageProps) {
     return <p>Profil utilisateur introuvable.</p>;
   }
 
-  // 4. Récupérer les départements depuis Prisma
+  // 4. Récupérer les départements
   const departments = await prisma.department.findMany({
     orderBy: {
       name: 'asc',
@@ -44,22 +46,25 @@ export default async function EditProfilePage({ params }: PageProps) {
     },
   });
 
-  // 4. Construire l'URL publique de l'avatar
+  // 5. Récupérer l'URL publique de l'avatar
   const avatarUrl = profile.avatarUrl
-    ? supabase.storage.from('avatars').getPublicUrl(profile.avatarUrl).data
-        .publicUrl
+    ? supabase.storage
+        .from('avatars')
+        .getPublicUrl(profile.avatarUrl).data.publicUrl
     : null;
 
-  // 5. Transmettre les données au composant d'affichage
+  // 6. Transmettre les données
   return (
     <EditProfile
       profile={{
         firstName: profile.firstName,
         lastName: profile.lastName,
         email: profile.email,
+
         birthDate: profile.birthDate
           ? profile.birthDate.toISOString().split('T')[0]
           : null,
+
         phone: profile.phone,
         bio: profile.bio,
         city: profile.city,

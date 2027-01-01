@@ -1,9 +1,9 @@
 import {
-  FiAperture,
-  FiBattery,
-  FiCamera,
+  // FiAperture,
+  // FiBattery,
+  // FiCamera,
   FiPlus,
-  FiSparkles,
+  // FiSparkles,
 } from 'react-icons/fi';
 
 import { HiOutlineSparkles } from 'react-icons/hi2';

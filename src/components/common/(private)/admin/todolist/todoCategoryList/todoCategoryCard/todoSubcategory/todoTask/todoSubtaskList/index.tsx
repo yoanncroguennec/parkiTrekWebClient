@@ -39,9 +39,11 @@ export default function TodoSubtaskList({
         {task.subtasks.map((subtask) => (
           <Stack
             key={subtask.id}
-            direction="row"
-            alignItems="center"
             spacing={1}
+            sx={{
+              alignItems: "center",
+              flexDirection: "row",
+            }}
           >
             <Checkbox
               size="small"
@@ -55,10 +57,10 @@ export default function TodoSubtaskList({
             />
 
             <Typography
-              fontSize={11}
-              flex={1}
               color={subtask.completed ? 'text.disabled' : '#617168'}
               sx={{
+                flex: 1,
+                fontSize: 12,
                 textDecoration: subtask.completed ? 'line-through' : 'none',
               }}
             >
@@ -72,8 +74,11 @@ export default function TodoSubtaskList({
         ))}
       </Stack>
 
-      <Stack direction="row" alignItems="center" spacing={1} mt={1}>
-        <Box flex={1}>
+      <Stack spacing={1} sx={{ 
+        alignItems: "center",
+        flexDirection: "row",
+      }}>
+        <Box sx={{ flex: 1 }}>
           <LinearProgress
             variant="determinate"
             value={progress}
@@ -88,7 +93,7 @@ export default function TodoSubtaskList({
           />
         </Box>
 
-        <Typography fontSize={9} color="text.secondary">
+        <Typography color="text.secondary" sx={{ fontSize: 12, }}>
           {completed}/{total}
         </Typography>
       </Stack>

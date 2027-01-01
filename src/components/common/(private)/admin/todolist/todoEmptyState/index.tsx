@@ -15,11 +15,11 @@ export default function TodoEmptyState({ onReset }: TodoEmptyStateProps) {
     >
       <FiSearch size={28} color="#91A194" />
 
-      <Typography fontWeight={700} mt={2}>
+      <Typography sx={{ fontWeight: 700, marginTop: 2, }}>
         Aucun résultat
       </Typography>
 
-      <Typography color="text.secondary" fontSize={12} mt={0.5}>
+      <Typography sx={{ color: "text.secondary", fontSize: 12, }}>
         Essaie une autre recherche ou modifie les filtres.
       </Typography>
 

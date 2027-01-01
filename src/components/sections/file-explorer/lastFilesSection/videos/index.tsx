@@ -139,7 +139,7 @@ export default function LatestYoutubeVideosSection({
           <YoutubeChannelButton
             component="a"
             href={channelUrl}
-            target="_blank"
+            // target="_blank"
             rel="noopener noreferrer"
             endIcon={<FiArrowRight />}
           >

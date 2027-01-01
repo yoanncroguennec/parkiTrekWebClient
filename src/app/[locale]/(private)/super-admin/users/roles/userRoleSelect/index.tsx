@@ -73,7 +73,7 @@ export default function UserRoleSelect({ users }: UserRoleSelectProps) {
 
   return (
     <Stack spacing={3}>
-      <Typography variant="h6" fontWeight={700}>
+      <Typography variant="h6" sx={{ fontWeight: 700, }}>
         Gestion des rôles utilisateurs
       </Typography>
 
@@ -103,7 +103,7 @@ export default function UserRoleSelect({ users }: UserRoleSelectProps) {
               Utilisateur sélectionné
             </Typography>
 
-            <Typography fontWeight={600}>
+            <Typography sx={{ fontWeight: 600 }}>
               {selectedUser.firstName} {selectedUser.lastName}
             </Typography>
 

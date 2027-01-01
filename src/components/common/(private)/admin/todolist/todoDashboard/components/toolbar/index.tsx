@@ -61,11 +61,13 @@ export default function Toolbar({
 
   return (
     <Stack
-      direction={{ xs: 'column', md: 'row' }}
-      justifyContent="space-between"
-      alignItems={{ xs: 'stretch', md: 'center' }}
-      gap={2}
-      mb={3}
+     sx={{
+       flexDirection: { xs: 'column', md: 'row' },
+      justifyContent: "space-between",
+      alignItems: { xs: 'stretch', md: 'center' },
+      gap: 2,
+      marginBottom: 3,
+     }}
     >
       {/* EXPAND / COLLAPSE */}
       <Button
@@ -83,42 +85,44 @@ export default function Toolbar({
 
       {/* SEARCH */}
       <Stack direction={{ xs: 'column', sm: 'row' }} spacing={1}>
-        <TextField
-          size="small"
-          fullWidth
-          value={search}
-          onChange={(e) => setSearch(e.target.value)}
-          placeholder="Rechercher une tâche..."
-          InputProps={{
-            startAdornment: (
-              <InputAdornment position="start">
-                <FiSearch size={16} color="#82958A" />
-              </InputAdornment>
-            ),
-            endAdornment: search ? (
-              <InputAdornment position="end">
-                <IconButton
-                  size="small"
-                  onClick={() => setSearch('')}
-                  aria-label="Effacer la recherche"
-                >
-                  <FiX size={14} />
-                </IconButton>
-              </InputAdornment>
-            ) : null,
-          }}
-          sx={{
-            minWidth: { sm: 240 },
-            '& .MuiOutlinedInput-root': {
-              bgcolor: '#FFFFFF',
-              borderRadius: 3,
-              fontSize: 12,
-              '& fieldset': {
-                borderColor: '#E5EAE1',
-              },
-            },
-          }}
-        />
+<TextField
+  size="small"
+  fullWidth
+  value={search}
+  onChange={(e) => setSearch(e.target.value)}
+  placeholder="Rechercher une tâche..."
+  slotProps={{
+    input: {
+      startAdornment: (
+        <InputAdornment position="start">
+          <FiSearch size={16} color="#82958A" />
+        </InputAdornment>
+      ),
+      endAdornment: search ? (
+        <InputAdornment position="end">
+          <IconButton
+            size="small"
+            onClick={() => setSearch('')}
+            aria-label="Effacer la recherche"
+          >
+            <FiX size={14} />
+          </IconButton>
+        </InputAdornment>
+      ) : null,
+    },
+  }}
+  sx={{
+    minWidth: { sm: 240 },
+    '& .MuiOutlinedInput-root': {
+      bgcolor: '#FFFFFF',
+      borderRadius: 3,
+      fontSize: 12,
+      '& fieldset': {
+        borderColor: '#E5EAE1',
+      },
+    },
+  }}
+/>
       </Stack>
 
       {/* ADD TASK */}

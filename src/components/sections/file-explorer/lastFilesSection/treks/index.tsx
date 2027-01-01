@@ -91,7 +91,7 @@ export default function LatestTreks({
             <CiMountain1 />
           </TrekHeaderIcon>
 
-          <Box minWidth={0}>
+          <Box sx={{ minWidth: 0, }}>
             <TrekHeading>
               {title} <Box component="span">TREKS</Box>
             </TrekHeading>

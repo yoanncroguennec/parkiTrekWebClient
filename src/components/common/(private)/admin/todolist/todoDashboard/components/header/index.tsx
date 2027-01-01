@@ -34,7 +34,7 @@ export default function Header() {
         />
       </Stack>
 
-      <Typography color="text.secondary" mt={1} fontSize={13}>
+      <Typography color="text.secondary" sx={{ fontSize: 14, }}>
         Organise, avance et construis Parki Trek étape par étape.
       </Typography>
     </Stack>

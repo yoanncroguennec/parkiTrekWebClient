@@ -77,7 +77,7 @@ export default function LatestPhotosSection({
             <FiCamera />
           </PhotosHeaderIcon>
 
-          <Box minWidth={0}>
+          <Box sx={{ minWidth: 0 }}>
             <PhotosHeading>
               {title} <Box component="span">PHOTOS</Box>
             </PhotosHeading>
@@ -145,7 +145,6 @@ export default function LatestPhotosSection({
           {mosaicPhotos.map((photo) => (
             <PhotoTile
               key={photo.id}
-              component={Link}
               href={photo.href}
               aria-label={`Voir ${photo.title}`}
             >
@@ -163,7 +162,6 @@ export default function LatestPhotosSection({
         {/* MORE PHOTOS */}
 
         <MorePhotosCard
-          component={Link}
           href={galleryUrl}
           aria-label={`Voir les ${totalPhotos} photos de la galerie`}
         >

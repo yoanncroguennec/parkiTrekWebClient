@@ -16,29 +16,15 @@ import {
 
 import { z } from 'zod';
 import { profileSchema } from '@/src/schemas/auth/profile-schema';
+import { UserProfile } from '@/src/types/auth/user/profile.types';
+import { Department } from '@/prisma/app/generated/prisma/browser';
 
 type FormValues = z.input<typeof profileSchema>;
 type FormOutput = z.output<typeof profileSchema>;
 
 interface FormEditProps {
-  profile: {
-    firstName: string;
-    lastName: string;
-    email: string;
-    birthDate: string | null;
-    phone: string | null;
-    bio: string | null;
-    city: string | null;
-    postalCode: string | null;
-    nameDepartmentId: string;
-    avatarUrl: string | null;
-  };
-
-  departments: {
-    id: string;
-    name: string;
-  }[];
-
+  profile: UserProfile;
+  departments: Department[];
   register: UseFormRegister<FormValues>;
   control: Control<FormValues, undefined, FormOutput>;
   errors: FieldErrors<FormValues>;
@@ -95,7 +81,7 @@ export default function FormEdit({
           component="label"
           htmlFor="birthDate"
           variant="body2"
-          fontWeight={500}
+          sx={{ fontWeight: 500, }}
         >
           Date de naissance
         </Typography>

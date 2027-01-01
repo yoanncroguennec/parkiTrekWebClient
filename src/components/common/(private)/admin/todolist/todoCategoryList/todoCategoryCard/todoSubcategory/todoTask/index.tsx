@@ -67,7 +67,7 @@ export default function TodoTask({
         overflow: 'hidden',
       }}
     >
-      <Stack direction="row" alignItems="center" spacing={1} px={1.2} py={1}>
+      <Stack spacing={1} sx={{ alignItems: "center", flexDirection: "row", }}>
         <Checkbox
           size="small"
           checked={task.completed}
@@ -82,19 +82,18 @@ export default function TodoTask({
           }}
         />
 
-        <Box flex={1} minWidth={0}>
+        <Box sx={{ flex: 1, minWidth: 0 }}>
           <Typography
-            fontSize={12}
-            fontWeight={650}
             sx={{
               textDecoration: task.completed ? 'line-through' : 'none',
               color: task.completed ? '#A0AAA2' : '#34473C',
+              fontSize: 12, fontWeight: 650,
             }}
           >
             {task.title}
           </Typography>
 
-          <Typography fontSize={10} color="text.secondary" mt={0.3}>
+          <Typography color="text.secondary" sx={{ fontSize: 12, }}>
             {task.description}
           </Typography>
         </Box>
@@ -112,11 +111,10 @@ export default function TodoTask({
           }}
         />
 
-        <Stack direction="row" alignItems="center" spacing={0.5}>
+        <Stack sx={{ direction: "row", alignItems: "center", }} spacing={0.5}>
           <Typography
-            fontSize={9}
             color="text.secondary"
-            sx={{ display: { xs: 'none', md: 'block' } }}
+            sx={{ display: { xs: 'none', md: 'block' }, fontSize: 12, }}
           >
             {task.dueDate
               ? new Date(`${task.dueDate}T00:00:00`).toLocaleDateString('fr-FR')

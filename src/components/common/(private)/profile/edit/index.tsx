@@ -1,48 +1,33 @@
+
 'use client';
 
 import { useState } from 'react';
 import { useForm } from 'react-hook-form';
 import { zodResolver } from '@hookform/resolvers/zod';
 import { z } from 'zod';
+
 import { Alert, Paper, Snackbar, Stack, TextField } from '@mui/material';
+
 import { useRouter } from '@/i18n/navigation';
+
 import { profileSchema } from '@/src/schemas/auth/profile-schema';
 import { updateProfile } from '@/src/actions/user/update-profile';
 import { saveAvatar } from '@/src/actions/user/save-avatar';
+
 import { uploadAvatar } from '@/src/libs/supabase/storage/upload-avatar';
 import { createClient } from '@/src/libs/supabase/client';
+
 import { AvatarEdit, FooterActions, FormEdit, Header } from './components';
+
 import type { UserProfile } from '@/src/types/auth/user/profile.types';
-
-interface ProfileFormProps {
-  profile: {
-    firstName: string;
-    lastName: string;
-    email: string;
-    birthDate: string | null;
-    phone: string | null;
-    bio: string | null;
-    city: string | null;
-    postalCode: string | null;
-    nameDepartmentId: string;
-    avatarUrl: string | null;
-  };
-
-  departments: {
-    id: string;
-    name: string;
-  }[];
-}
+import type { Department } from '@/src/types/department/department.types';
 
 interface ProfileFormProps {
   profile: UserProfile;
+  departments: Department[];
 }
 
 type SnackbarSeverity = 'success' | 'error' | 'warning';
-
-// --------------------------------------------------
-// 2. Composant ProfileForm
-// --------------------------------------------------
 
 export default function ProfileForm({
   profile,
@@ -51,25 +36,24 @@ export default function ProfileForm({
   const router = useRouter();
 
   // --------------------------------------------------
-  // 3. États locaux
+  // États locaux
   // --------------------------------------------------
-  // Fichier sélectionné
+
   const [avatarFile, setAvatarFile] = useState<File | null>(null);
 
-  // Chargement de l'upload
   const [isUploadingAvatar, setIsUploadingAvatar] = useState(false);
 
-  // Chargement de la suppression
   const [isDeletingAvatar, setIsDeletingAvatar] = useState(false);
 
-  // Snackbar
   const [snackbarOpen, setSnackbarOpen] = useState(false);
+
   const [snackbarMessage, setSnackbarMessage] = useState('');
+
   const [snackbarSeverity, setSnackbarSeverity] =
     useState<SnackbarSeverity>('success');
 
   // --------------------------------------------------
-  // 4. React Hook Form
+  // React Hook Form
   // --------------------------------------------------
 
   const {
@@ -87,7 +71,11 @@ export default function ProfileForm({
     defaultValues: {
       firstName: profile.firstName,
       lastName: profile.lastName,
-      birthDate: profile.birthDate ?? '',
+
+      birthDate: profile.birthDate
+        ? profile.birthDate.toISOString().split('T')[0]
+        : '',
+
       phone: profile.phone ?? '',
       bio: profile.bio ?? '',
       city: profile.city ?? '',
@@ -97,22 +85,26 @@ export default function ProfileForm({
   });
 
   // --------------------------------------------------
-  // 5. Notifications
+  // Notifications
   // --------------------------------------------------
 
-  function showSnackbar(message: string, severity: SnackbarSeverity) {
+  function showSnackbar(
+    message: string,
+    severity: SnackbarSeverity,
+  ) {
     setSnackbarMessage(message);
     setSnackbarSeverity(severity);
     setSnackbarOpen(true);
   }
 
   // --------------------------------------------------
-  // 7. Soumission du formulaire
+  // Soumission du formulaire
   // --------------------------------------------------
 
   async function onSubmit(data: z.output<typeof profileSchema>) {
     try {
-      // Étape 1 : mettre à jour les informations personnelles
+      // Étape 1 : mise à jour des informations personnelles
+
       const profileResult = await updateProfile(data);
 
       if (!profileResult.success) {
@@ -120,11 +112,11 @@ export default function ProfileForm({
         return;
       }
 
-      // Étape 2 : envoyer le nouvel avatar si nécessaire
+      // Étape 2 : upload du nouvel avatar
+
       if (avatarFile) {
         const supabase = createClient();
 
-        // Récupérer l'utilisateur connecté
         const {
           data: { user },
           error,
@@ -139,10 +131,8 @@ export default function ProfileForm({
         setIsUploadingAvatar(true);
 
         try {
-          // Envoyer l'image dans Supabase Storage
           filePath = await uploadAvatar(user.id, avatarFile);
 
-          // Enregistrer le chemin dans Prisma
           const avatarResult = await saveAvatar(filePath);
 
           if (!avatarResult.success) {
@@ -153,7 +143,6 @@ export default function ProfileForm({
             showSnackbar(avatarResult.message, 'warning');
           }
         } catch (error) {
-          // Supprimer le nouvel avatar si son enregistrement échoue
           if (filePath) {
             const { error: deleteError } = await supabase.storage
               .from('avatars')
@@ -173,20 +162,28 @@ export default function ProfileForm({
         }
       }
 
-      // Étape 3 : afficher la confirmation
+      // Étape 3 : confirmation
+
       showSnackbar('Votre profil a été mis à jour.', 'success');
 
-      // Étape 4 : actualiser les données serveur
+      // Étape 4 : actualisation des données serveur
+
       router.refresh();
     } catch (error) {
       console.error('Erreur lors de la mise à jour :', error);
 
       showSnackbar(
-        error instanceof Error ? error.message : 'Une erreur est survenue.',
+        error instanceof Error
+          ? error.message
+          : 'Une erreur est survenue.',
         'error',
       );
     }
   }
+
+  // --------------------------------------------------
+  // Rendu
+  // --------------------------------------------------
 
   return (
     <Paper
@@ -201,6 +198,7 @@ export default function ProfileForm({
       }}
     >
       {/* Notifications */}
+
       <Snackbar
         open={snackbarOpen}
         autoHideDuration={4000}
@@ -220,7 +218,11 @@ export default function ProfileForm({
         </Alert>
       </Snackbar>
 
-      <Stack component="form" spacing={3} onSubmit={handleSubmit(onSubmit)}>
+      <Stack
+        component="form"
+        spacing={3}
+        onSubmit={handleSubmit(onSubmit)}
+      >
         <Header />
 
         <AvatarEdit
@@ -235,6 +237,7 @@ export default function ProfileForm({
         />
 
         {/* Biographie */}
+
         <TextField
           label="Biographie"
           multiline

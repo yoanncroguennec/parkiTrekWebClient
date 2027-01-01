@@ -30,7 +30,7 @@ export default function TodoSubcategory({
               pl: { xs: 1.5, md: 2.5 },
             }}
           >
-            <Stack direction="row" alignItems="center" spacing={1} py={0.8}>
+            <Stack spacing={1} sx={{ alignItems: "center", flexDirection: "row", }}>
               <IconButton
                 size="small"
                 onClick={() => toggleSubcategoryAccordion(subcategory.id)}
@@ -44,21 +44,23 @@ export default function TodoSubcategory({
               </IconButton>
 
               <Typography
-                flex={1}
-                fontSize={12}
-                fontWeight={750}
-                color="#415349"
+                sx={{
+                  flex: 1,
+                fontSize: 12,
+                fontWeight: 750,
+                color: "#415349"
+                }}
               >
                 {subcategory.name}
               </Typography>
 
-              <Typography fontSize={10} color="text.secondary">
+              <Typography sx={{ fontSize: 10, color: "text.secondary", }}>
                 {completed}/{subcategory.tasks.length}
               </Typography>
             </Stack>
 
             <Collapse in={isExpanded}>
-              <Stack spacing={1} mt={0.5}>
+              <Stack spacing={1}>
                 {subcategory.tasks.map((task) => (
                   <TodoTask
                     key={task.id}

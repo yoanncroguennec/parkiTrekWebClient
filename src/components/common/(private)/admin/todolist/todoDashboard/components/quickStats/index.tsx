@@ -87,7 +87,7 @@ export default function QuickStats({
               },
             }}
           >
-            <Stack direction="row" alignItems="center" spacing={1}>
+            <Stack spacing={1} sx={{ alignItems: "center", flexDirection: "row", }}>
               <Box
                 sx={{
                   width: 34,
@@ -102,16 +102,15 @@ export default function QuickStats({
                 <Icon size={16} />
               </Box>
 
-              <Typography color="text.secondary" fontSize={11}>
+              <Typography color="text.secondary" sx={{ fontSize: 12, }}>
                 {stat.label}
               </Typography>
             </Stack>
 
             <Typography
-              fontSize={27}
-              fontWeight={750}
-              mt={1.5}
-              letterSpacing="-1px"
+              sx={{
+                fontSize: 27, fontWeight: 750, marginTop: 1.5, letterSpacing: "-1px",
+              }}
             >
               {stat.value}
             </Typography>

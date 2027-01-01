@@ -44,9 +44,9 @@ export default function Reason({ activeTab }: ReasonProps) {
         <ReasonText>{currentConfig.reasonDescription}</ReasonText>
 
         <ProductButton
-          component="a"
+          // component="a"
           href="https://www.dji.com/fr"
-          target="_blank"
+          // target="_blank"
           rel="noopener noreferrer"
           endIcon={<FiArrowUpRight />}
         >

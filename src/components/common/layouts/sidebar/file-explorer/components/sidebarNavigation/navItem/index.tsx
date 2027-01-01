@@ -20,7 +20,6 @@ export default function NavItem({
 }: NavItemProps) {
   return (
     <NavigationItem
-      component={Link}
       href={href}
       active={active}
       aria-current={active ? 'page' : undefined}

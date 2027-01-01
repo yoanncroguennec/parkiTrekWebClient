@@ -31,7 +31,7 @@ export default function TodoDashboard({
     <>
       <Header />
 
-      <Stack direction={{ xs: 'column', lg: 'row' }} width="100%" spacing={2}>
+      <Stack spacing={2} sx={{ flexDirection: { xs: 'column', lg: 'row' }, width: "100%" }}>
         <Hero progress={progress} total={total} completed={completed} />
 
         <QuickStats
@@ -45,11 +45,13 @@ export default function TodoDashboard({
       </Stack>
 
       <Stack
-        direction={{ xs: 'column', md: 'row' }}
-        alignItems={{ xs: 'stretch', md: 'center' }}
-        justifyContent="space-between"
-        gap={2}
-        my={3}
+    sx={{
+          flexDirection: { xs: 'column', md: 'row' },
+        alignItems: { xs: 'stretch', md: 'center' },
+        justifyContent: "space-between",
+        gap: 2,
+        marginBottom: 3,
+    }}
       >
         <Filters filter={filter} setFilter={setFilter} />
 

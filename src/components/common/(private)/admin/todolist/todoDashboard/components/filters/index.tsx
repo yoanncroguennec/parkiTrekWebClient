@@ -18,7 +18,9 @@ const filters: { value: Filter; label: string }[] = [
 
 export default function Filters({ filter, setFilter }: FiltersProps) {
   return (
-    <Stack direction="row" alignItems="center" gap={1} flexWrap="wrap" mb={3}>
+    <Stack sx={{
+      flexDirection: "row", alignItems: "center", gap: 1, flexWrap: "wrap", marginBottom: 3,
+    }}>
       {filters.map((item) => {
         const isActive = filter === item.value;
 

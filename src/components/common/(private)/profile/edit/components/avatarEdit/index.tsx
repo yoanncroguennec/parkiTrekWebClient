@@ -130,11 +130,11 @@ export default function AvatarEdit({
   return (
     <>
       <Stack
-        direction={{ xs: 'column', sm: 'row' }}
-        alignItems="center"
-        justifyContent="space-evenly"
         spacing={3}
         sx={{
+          flexDirection: { xs: 'column', sm: 'row' },
+        alignItems: "center",
+        justifyContent: "space-evenly",
           position: 'relative',
         }}
       >
@@ -184,7 +184,7 @@ export default function AvatarEdit({
           </IconButton>
         </Box>
 
-        <Stack spacing={2} alignItems={{ xs: 'center', sm: 'flex-start' }}>
+        <Stack spacing={2} sx={{ alignItems: { xs: 'center', sm: 'flex-start' }, }}>
           <Button
             color="error"
             variant="outlined"

@@ -3,28 +3,15 @@
 import { Box, Container } from '@mui/material';
 
 import ProfileForm from '@/src/components/common/(private)/profile/edit';
+import type { UserProfile } from '@/src/types/auth/user/profile.types';
+import type { Department } from '@/prisma/app/generated/prisma/browser';
 
 const bgEditProfile =
   '/assets/imgs/(private)/dashboard/profil/edit/bgEditProfile.png';
 
 interface EditProfileProps {
-  profile: {
-    firstName: string;
-    lastName: string;
-    email: string;
-    birthDate: string | null;
-    phone: string | null;
-    bio: string | null;
-    city: string | null;
-    postalCode: string | null;
-    nameDepartmentId: string;
-    avatarUrl: string | null;
-  };
-
-  departments: {
-    id: string;
-    name: string;
-  }[];
+  profile: UserProfile;
+  departments: Department[];
 }
 
 export default function EditProfile({

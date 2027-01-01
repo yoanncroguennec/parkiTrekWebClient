@@ -5,7 +5,7 @@ import { Box, Stack, Typography } from '@mui/material';
 import { FaArrowRight } from 'react-icons/fa';
 
 import { dataCards, pillars } from './constants/links.constants';
-import { BACKGROUND_GLOWS } from '../file-explorer/data';
+import { BACKGROUND_GLOWS } from '../(website)/file-explorer/data';
 
 import { BackgroundGlow, PrimaryButton } from '@/src/components/ui';
 import { ContainerApp } from '@/src/components/common/layouts';

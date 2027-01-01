@@ -1,5 +1,6 @@
 import { Box, Stack, Typography } from '@mui/material';
 import { alpha, styled } from '@mui/material/styles';
+import type { BoxProps } from '@mui/material';
 
 // CENTER CELL
 export const CenterCell = styled(Box)({
@@ -22,7 +23,7 @@ export const GalleryCenterZoomTarget = styled(Box)({
 });
 
 // MAIN SECTION
-export const GalleryCenterSection = styled(Box)({
+export const GalleryCenterSection = styled(Box)<BoxProps>({
   position: 'relative',
   isolation: 'isolate',
   width: '100%',

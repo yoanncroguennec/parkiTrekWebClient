@@ -1,6 +1,6 @@
 import simplify from 'simplify-js'; // Réduit le nombre de points d'une ligne ou d'un tracé tout en conservant sa forme générale, afin d'améliorer les performances et de diminuer la quantité de données à traiter.
 
-import { GpxPoint, SimplifiedPoint } from '../../../../constants/types/gpx';
+import { GpxPoint, SimplifiedPoint } from '@/src/types/gpx';
 
 // export type GpxPoint = {
 //   lat: number;

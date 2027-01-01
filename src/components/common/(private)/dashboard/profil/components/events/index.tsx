@@ -11,8 +11,9 @@ import {
   MdAdd,
 } from 'react-icons/md';
 
-import eventsData from '@/src/data/events/events.json';
+import eventsDataJson from '@/src/data/events/events.json';
 
+import type { EventsData } from '@/src/types/event/event.types';
 import { Link } from '@/i18n/navigation';
 import { CardContainer } from '@/src/components/ui/containers';
 
@@ -40,6 +41,8 @@ import {
 } from './Events.Styles';
 
 const imgBgCard = '/assets/imgs/(private)/dashboard/profil/bgProfil.jpg';
+
+const eventsData = eventsDataJson as EventsData;
 
 export default function Events() {
   const events: Event[] = eventsData.events.slice(0, 2);

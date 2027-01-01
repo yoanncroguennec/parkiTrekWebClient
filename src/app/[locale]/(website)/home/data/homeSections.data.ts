@@ -15,7 +15,6 @@ import {
   ContactSection,
 } from '@/src/components/sections/(website)/home';
 
-// DATA
 export const homeSections: ComponentType[] = [
   HeaderSection,
   ObjectivesSection,

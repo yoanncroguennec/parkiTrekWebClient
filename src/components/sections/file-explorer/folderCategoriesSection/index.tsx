@@ -6,7 +6,7 @@ import { HiOutlineFolder } from 'react-icons/hi';
 import {
   FolderCategoryValue,
   FolderCategory,
-} from '@/src/app/[locale]/file-explorer/types';
+} from '@/src/app/[locale]/(website)/file-explorer/types';
 // STYLES
 import {
   FoldersCardsContainer,

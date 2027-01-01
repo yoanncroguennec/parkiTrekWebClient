@@ -52,11 +52,8 @@ export default function TodoCategoryCard({
       }}
     >
       <Stack
-        direction="row"
-        alignItems="center"
         spacing={1.5}
-        px={{ xs: 1.5, md: 2.5 }}
-        py={2}
+sx={{ alignItems: "center", flexDirection: "row", }}
       >
         <Checkbox
           checked={allDone}
@@ -86,17 +83,17 @@ export default function TodoCategoryCard({
           <Icon size={20} />
         </Box>
 
-        <Box flex={1} minWidth={0}>
-          <Typography fontSize={13} fontWeight={750} color="#263D32">
+        <Box sx={{ flex: 1, minWidth: 0, }}>
+          <Typography sx={{ fontSize: 14, fontWeight: 750, color: "#263D32", }}>
             {category.name}
           </Typography>
 
-          <Typography fontSize={10} color="text.secondary" mt={0.3}>
+          <Typography sx={{ fontSize: 10, color: "text.secondary", }}>
             {category.description}
           </Typography>
         </Box>
 
-        <Stack direction="row" alignItems="center" spacing={1.5}>
+        <Stack sx={{ flexDirection: "row", alignItems: "center", }} spacing={1.5}>
           <Box
             sx={{
               width: { xs: 45, sm: 75 },

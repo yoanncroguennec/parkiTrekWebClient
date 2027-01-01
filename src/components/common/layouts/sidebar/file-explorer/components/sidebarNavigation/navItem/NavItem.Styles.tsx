@@ -1,11 +1,11 @@
 import { styled } from '@mui/material/styles';
-import ButtonBase from '@mui/material/ButtonBase';
+import { Link } from '@/i18n/navigation';
 
 interface NavigationItemProps {
   active?: boolean;
 }
 
-export const NavigationItem = styled(ButtonBase, {
+export const NavigationItem = styled(Link, {
   shouldForwardProp: (prop) => prop !== 'active',
 })<NavigationItemProps>(({ theme, active }) => ({
   display: 'flex',

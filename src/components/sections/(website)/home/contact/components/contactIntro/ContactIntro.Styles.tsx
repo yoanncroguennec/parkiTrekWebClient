@@ -1,5 +1,5 @@
 import { styled, Box, Typography } from '@mui/material';
-
+import type { TypographyProps } from '@mui/material';
 /* =====================================================
    COLORS
 ===================================================== */
@@ -31,7 +31,7 @@ export const ContactTitleLineWrapper = styled(Box)({
 
 export const ContactTitleLine = styled(Typography, {
   shouldForwardProp: (prop) => prop !== '$accent',
-})<{ $accent?: boolean }>(({ $accent }) => ({
+})<{ $accent?: boolean } & TypographyProps>(({ $accent }) => ({
   display: 'block',
   width: 'fit-content',
   maxWidth: '100%',

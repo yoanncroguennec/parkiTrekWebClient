@@ -48,16 +48,16 @@ export default async function UsersPage({ params }: UsersPageProps) {
 
   return (
     <Box sx={{ p: 3 }}>
-      <Typography variant="h4" fontWeight={700} mb={1}>
+      <Typography variant="h4">
         Gestion des utilisateurs
       </Typography>
 
-      <Typography color="text.secondary" mb={3}>
+      <Typography color="text.secondary" sx={{ marginBottom: 3, }}>
         Retrouvez et gérez les comptes utilisateurs de Parki Trek.
       </Typography>
 
       <Paper sx={{ p: 2, mb: 3 }}>
-        <Typography variant="h5" fontWeight={700}>
+        <Typography variant="h5" sx={{ fontWeight: 700 }}>
           {users.length}
         </Typography>
         <Typography color="text.secondary">Utilisateurs enregistrés</Typography>

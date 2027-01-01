@@ -2,6 +2,8 @@
 
 import Image from 'next/image';
 import { Box, Stack, Typography, Button, styled } from '@mui/material';
+import type { BoxProps, ButtonProps } from '@mui/material';
+import { Link } from '@/i18n/navigation';
 
 export const PhotosSection = styled(Box)(({ theme }) => ({
   position: 'relative',
@@ -107,7 +109,7 @@ export const PhotosDescription = styled(Typography)({
   lineHeight: 1.5,
 });
 
-export const GalleryButton = styled(Button)({
+export const GalleryButton = styled(Button)<ButtonProps>({
   minHeight: '43px',
   padding: '0 18px',
   gap: '10px',
@@ -319,7 +321,7 @@ export const PhotoMosaic = styled(Box)(({ theme }) => ({
   },
 }));
 
-export const PhotoTile = styled(Box)({
+export const PhotoTile = styled(Link)({
   position: 'relative',
   display: 'block',
   minWidth: 0,
@@ -362,7 +364,7 @@ export const MosaicImage = styled(Image)({
    MORE PHOTOS CARD
 ========================================================= */
 
-export const MorePhotosCard = styled(Box)(({ theme }) => ({
+export const MorePhotosCard = styled(Link)(({ theme }) => ({
   position: 'relative',
   display: 'flex',
   flexDirection: 'column',

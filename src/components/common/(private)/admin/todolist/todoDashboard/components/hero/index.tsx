@@ -89,10 +89,10 @@ export default function Hero({ progress, total, completed }: HeroProps) {
               sx={{ color: '#FFF', flexDirection: 'row', gap: 1 }}
             >
               <Icon color="#FFF" size={18} />
-              <Typography fontSize={23} fontWeight={750} mt={1}>
+              <Typography sx={{ fontSize: 24, fontWeight: 750, }}>
                 {stat.value}
               </Typography>
-              <Typography fontSize={10} color="">
+              <Typography sx={{ fontSize: 10, }}>
                 {stat.label}
               </Typography>
             </Stack>

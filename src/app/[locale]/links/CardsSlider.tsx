@@ -128,10 +128,9 @@ export default function CardsSlider() {
           >
             {/* INDICATORS */}
             <Stack
-              direction="row"
-              alignItems="center"
-              gap={1}
               sx={{
+                alignItems: "center",
+                flexDirection: "row",
                 gap: 1.5,
                 mt: 2,
                 justifyContent: 'center',
